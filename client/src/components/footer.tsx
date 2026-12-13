@@ -134,12 +134,24 @@ function Footer() {
                         </Popup>
                     </>}
                 </p>
-                <div className="w-fit-content inline-flex rounded-full border border-zinc-200 p-[3px] dark:border-zinc-700">
-                    <ThemeButton mode='light' current={modeState} label="Toggle light mode" icon="ri-sun-line" onClick={setMode} />
-                    <ThemeButton mode='system' current={modeState} label="Toggle system mode" icon="ri-computer-line" onClick={setMode} />
-                    <ThemeButton mode='dark' current={modeState} label="Toggle dark mode" icon="ri-moon-line" onClick={setMode} />
-                </div>
-            </div>
+               <div className="w-fit-content inline-flex rounded-full border border-zinc-200 p-[3px] dark:border-zinc-800">
+    <ThemeButton mode="light" current={modeState} label="Toggle light mode" icon="ri-sun-line" onClick={setMode} />
+    <ThemeButton mode="system" current={modeState} label="Toggle system mode" icon="ri-computer-line" onClick={setMode} />
+    <ThemeButton mode="dark" current={modeState} label="Toggle dark mode" icon="ri-moon-line" onClick={setMode} />
+  </div>
+
+  {/* 👇 从这里开始是你添加的代码 👇 */}
+  <a 
+    href="https://19901111.xyz/66" 
+    target="_blank" 
+    rel="noreferrer"
+    className="ml-2 text-sm text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-300 underline underline-offset-4 transition-colors"
+  >
+    联系我
+  </a>
+  {/* 👆 到这里结束 👆 */}
+
+</div>
         </footer>
     );
 }
