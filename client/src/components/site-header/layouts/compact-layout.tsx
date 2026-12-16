@@ -19,9 +19,17 @@ export const compactLayoutDefinition: HeaderLayoutDefinition = {
             showDescription={false}
           />
           <div className="flex min-w-0 flex-1 items-center justify-end">
-            <div className="flex min-w-0 flex-row items-center justify-end text-sm t-primary">
-              <NavBar menu={false} itemClassName="px-0 py-1 pr-3 md:p-0 md:pr-3 text-sm font-medium text-neutral-700 dark:text-neutral-200" />
-            </div>
+           <div className="flex min-w-0 flex-1 items-center justify-end text-sm t-primary">
+  <a
+    href="https://m.tb.cn/h.jDN4On2?tk=9mR36nUVlsQ"
+    target="_blank"
+    rel="noreferrer"
+    className="whitespace-nowrap px-0 py-1 pr-3 md:p-0 md:pr-3 text-sm font-medium text-neutral-700 dark:text-neutral-200 hover:opacity-70 transition-opacity"
+  >
+    闲鱼
+  </a>
+  <NavBar menu={false} itemClassName="px-0 py-1 pr-3 md:p-0 md:pr-3 text-sm font-medium text-neutral-700 dark:text-neutral-200" />
+</div>
             <div className="flex shrink-0 flex-row items-center gap-3">
               {children ? <div className="flex items-center text-sm t-primary">{children}</div> : null}
               <HeaderActions profile={profile} plain className="flex flex-row items-center gap-3" />
