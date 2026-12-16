@@ -12,9 +12,17 @@ export const classicLayoutDefinition: HeaderLayoutDefinition = {
         <BrandLink siteConfig={siteConfig} className="mr-8 hidden flex-row items-center md:flex" />
         <div className="flex min-w-0 flex-1 items-center justify-center">
           <div className="scrollbar-none min-w-0 max-w-full overflow-x-auto rounded-full bg-w px-2 shadow-xl shadow-light t-primary">
-            <div className="flex min-w-max flex-row items-center whitespace-nowrap">
-              <NavBar menu={false} itemClassName="whitespace-nowrap px-3 py-3 md:p-3 text-[15px]" />
-            </div>
+           <div className="flex min-w-max flex-row items-center whitespace-nowrap">
+  <a
+    href="https://m.tb.cn/h.jDN4On2?tk=9mR36nUVlsQ"
+    target="_blank"
+    rel="noreferrer"
+    className="whitespace-nowrap px-3 py-3 md:p-3 text-[15px] hover:opacity-70 transition-opacity"
+  >
+    闲鱼
+  </a>
+  <NavBar menu={false} itemClassName="whitespace-nowrap px-3 py-3 md:p-3 text-[15px]" />
+</div>
           </div>
         </div>
         <div className="ml-8 hidden flex-row items-center space-x-2 md:flex">
