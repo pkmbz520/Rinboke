@@ -60,7 +60,16 @@ export function Menu({ profile }: { profile?: Profile | null }) {
             <SearchButton onClose={onClose} />
             <LanguageSwitch />
             <UserAvatar profile={profile} />
-          </div>
+          </div><a
+  href="https://m.tb.cn/h.jDN4On2?tk=9mR36nUVlsQ"
+  target="_blank"
+  rel="noreferrer"
+  onClick={onClose}
+  className="flex items-center rounded-lg px-3 py-2 text-sm text-neutral-700 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+>
+  闲鱼
+</a>
+
           <NavBar menu={true} onClick={onClose} />
         </div>
       </Popup>
