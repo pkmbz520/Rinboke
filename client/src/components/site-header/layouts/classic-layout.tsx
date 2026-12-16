@@ -41,8 +41,17 @@ export const classicLayoutDefinition: HeaderLayoutDefinition = {
               siteConfig={siteConfig}
               compact
               className="visible mr-auto flex flex-row items-center py-2 opacity-100 duration-300 md:hidden"
-            />
-            <NavBar menu={false} />
+           
+/>
+<a
+  href="https://m.tb.cn/h.jDN4On2?tk=9mR36nUVlsQ"
+  target="_blank"
+  rel="noreferrer"
+  className="whitespace-nowrap px-2 py-1 text-[15px] hover:opacity-70 transition-opacity"
+>
+  闲鱼
+</a>
+<NavBar menu={false} />
             <div className="ml-auto flex items-center gap-1">
               {children ? <div className="flex items-center text-sm t-primary">{children}</div> : null}
               <Menu profile={profile} />
