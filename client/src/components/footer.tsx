@@ -118,17 +118,25 @@ function Footer() {
                                 <p className='font-bold t-primary'>
                                     {t('footer.rss')}
                                 </p>
-                                <p>
-                                    <a href='/rss.xml'>
-                                        RSS
-                                    </a> <Spliter />
-                                    <a href='/atom.xml'>
-                                        Atom
-                                    </a> <Spliter />
-                                    <a href='/rss.json'>
-                                        JSON
-                                    </a>
-                                </p>
+                               <p>
+    <a href='/rss.xml'>
+        RSS
+    </a> <Spliter />
+    <a href='/atom.xml'>
+        Atom
+    </a> <Spliter />
+    <a href='/rss.json'>
+        JSON
+    </a> <Spliter />
+    <a
+        href='mailto:672325838@qq.com'
+        title='672325838@qq.com'
+        aria-label='邮箱'
+        className='inline-flex items-center'
+    >
+        <i className='ri-mail-line' />
+    </a>
+</p>
 
                             </div>
                         </Popup>
