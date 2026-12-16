@@ -125,9 +125,14 @@ function Footer() {
     <a href='/atom.xml'>
         Atom
     </a> <Spliter />
-    <a href='/rss.json'>
-        JSON
-    </a> <Spliter />
+                        <a href='/rss.json'>
+                        JSON
+                    </a>
+                </p>
+            </div>
+        </Popup>
+    </>}
+    <Spliter />
     <a
         href='mailto:672325838@qq.com'
         title='672325838@qq.com'
@@ -138,26 +143,21 @@ function Footer() {
     </a>
 </p>
 
-                            </div>
-                        </Popup>
-                    </>}
-                </p>
-               <div className="w-fit-content inline-flex rounded-full border border-zinc-200 p-[3px] dark:border-zinc-800">
+ <div className="w-fit-content inline-flex items-center rounded-full border border-zinc-200 p-[3px] dark:border-zinc-800">
     <ThemeButton mode="light" current={modeState} label="Toggle light mode" icon="ri-sun-line" onClick={setMode} />
     <ThemeButton mode="system" current={modeState} label="Toggle system mode" icon="ri-computer-line" onClick={setMode} />
     <ThemeButton mode="dark" current={modeState} label="Toggle dark mode" icon="ri-moon-line" onClick={setMode} />
-  </div>
-
-  {/* 👇 从这里开始是你添加的代码 👇 */}
-  <a 
-    href="https://19901111.xyz/66" 
-    target="_blank" 
-    rel="noreferrer"
-    className="ml-2 text-sm text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-300 underline underline-offset-4 transition-colors"
-  >
-    联系我
-  </a>
-  {/* 👆 到这里结束 👆 */}
+    <a
+        href="https://19901111.xyz/66"
+        target="_blank"
+        rel="noreferrer"
+        title="联系我"
+        aria-label="联系我"
+        className="inline-flex items-center justify-center w-7 h-7 rounded-full text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-300 transition-colors"
+    >
+        <i className="ri-wechat-line text-base" />
+    </a>
+</div>
 
 </div>
         </footer>
